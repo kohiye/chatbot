@@ -1,0 +1,88 @@
+'Glek Glekiv' at 2025-12-01 17:40:04.959739: /start
+'bot' at 2025-12-01 17:40:04.959949: hallo
+'Glek Glekiv' at 2025-12-01 17:40:10.605973: /caps GLEK
+'bot' at 2025-12-01 17:40:10.606167: GLEK
+'Glek Glekiv' at 2025-12-01 17:40:14.804194: hi
+'bot' at 2025-12-01 17:40:14.804296: hi
+'Glek Glekiv' at 2025-12-01 17:40:17.906350: /geg
+'bot' at 2025-12-01 17:40:17.906574: Tut mir leid, ich kenne diesen Befehl nicht.
+'Glek Glekiv' at 2025-12-01 19:30:27.673892: tit
+'bot' at 2025-12-01 19:30:27.674052: tit
+'Glek Glekiv' at 2025-12-01 19:31:10.910637: /start
+'bot' at 2025-12-01 19:31:10.910798: hallo
+'Glek Glekiv' at 2025-12-01 19:31:14.196777: /image
+'Glek Glekiv' at 2025-12-01 19:31:51.806773: /start
+'bot' at 2025-12-01 19:31:51.806926: hallo
+'Glek Glekiv' at 2025-12-01 19:31:56.101851: /image
+'Glek Glekiv' at 2025-12-01 19:40:10.124677: /image Kemerovo
+'Glek Glekiv' at 2025-12-01 19:41:20.195775: /image Kemerovo
+'Glek Glekiv' at 2025-12-01 20:54:15.067136: /image Kemerovo
+'bot' at 2025-12-01 20:54:15.067315: Tut mir leid, ich kenne diesen Befehl nicht.
+'Glek Glekiv' at 2025-12-01 20:54:22.110244: /astro Kemerovo
+'Glek Glekiv' at 2025-12-01 20:54:27.429895: /astro London
+'Glek Glekiv' at 2025-12-01 20:54:35.938464: /current Kemerovo
+'bot' at 2025-12-01 20:54:36.567684: 
+    Current weather in Кемерово:
+    temperature: -12.8°C;
+    condition: Heavy snow;
+    wind speed: 25.2 km/h ; direction: S;
+    pressure: 1028.0 mb;
+    humidity: 85%;
+    
+'Glek Glekiv' at 2025-12-01 20:54:53.452003: /current Seattle
+'bot' at 2025-12-01 20:54:54.058674: 
+    Current weather in Seattle:
+    temperature: 2.2°C;
+    condition: Overcast;
+    wind speed: 3.6 km/h ; direction: NW;
+    pressure: 1026.0 mb;
+    humidity: 89%;
+    
+'Glek Glekiv' at 2025-12-01 22:03:08.496230: /current London
+'bot' at 2025-12-01 22:03:09.757947: 
+    Current weather in London:
+    temperature: 11.3°C;
+    condition: Light rain;
+    wind speed: 30.6 km/h ; direction: SSW;
+    pressure: 999.0 mb;
+    humidity: 94%;
+    
+'Glek Glekiv' at 2025-12-01 22:03:15.439444: /astro Kemerovo
+'Glek Glekiv' at 2025-12-01 22:16:44.853885: /forecast Kemerovo
+'bot' at 2025-12-01 22:16:45.463261: http://www.7timer.info/bin/api.pl?lon=86.0871213&lat=55.3550907&product=civil&output=json&tzshift=0
+'Glek Glekiv' at 2025-12-01 22:17:06.969718: /start
+'Glek Glekiv' at 2025-12-01 22:17:18.518035: /start
+'Glek Glekiv' at 2025-12-01 22:18:24.907927: /start
+'bot' at 2025-12-01 22:18:24.908095: hallo
+'Glek Glekiv' at 2025-12-01 22:18:34.553622: /astro London
+'bot' at 2025-12-01 22:18:35.286908: https://www.7timer.info/bin/astro.php?lon=-0.1277653&lat=51.5074456&ac=0&lang=en&unit=metric&output=internal&tzshift=0
+'Glek Glekiv' at 2025-12-01 22:18:41.461007: /forecast Kemerovo
+'bot' at 2025-12-01 22:18:41.925406: http://www.7timer.info/bin/api.pl?lon=86.0871213&lat=55.3550907&product=civil&output=json&tzshift=0
+'Glek Glekiv' at 2025-12-01 22:20:20.610108: /forecast Kemerovo
+'bot' at 2025-12-01 22:20:21.828844: http://www.7timer.info/bin/civil.php?lon=86.0871213&lat=55.3550907&ac=0&lang=en&unit=metric&output=internal&tzshift=0
+'Glek Glekiv' at 2025-12-01 22:20:48.851411: /astro Kemerovo
+'bot' at 2025-12-01 22:20:49.381965: https://www.7timer.info/bin/astro.php?lon=86.0871213&lat=55.3550907&ac=0&lang=en&unit=metric&output=internal&tzshift=0
+'Glek Glekiv' at 2025-12-01 22:21:22.315362: /astro Kemerovo
+'bot' at 2025-12-01 22:21:23.311717: https://www.7timer.info/bin/astro.php?lon=86.0871213&lat=55.3550907&ac=0&lang=en&unit=metric&output=internal&tzshift=1
+'Glek Glekiv' at 2025-12-01 22:22:40.595551: /forecast Kemerovo
+'bot' at 2025-12-01 22:22:41.470698: http://www.7timer.info/bin/civil.php?lon=86.0871213&lat=55.3550907&ac=0&lang=en&unit=metric&output=internal&tzshift=7
+'bot' at 2025-12-01 22:23:13.412565: http://www.7timer.info/bin/civil.php?lon=86.0871213&lat=55.3550907&ac=0&lang=en&unit=metric&output=internal&tzshift=7
+'Glek Glekiv' at 2025-12-01 22:23:27.324034: /forecast Kemerovo
+'bot' at 2025-12-01 22:23:27.781130: http://www.7timer.info/bin/civil.php?lon=86.0871213&lat=55.3550907&ac=0&lang=en&unit=metric&output=internal&tzshift=0
+'Glek Glekiv' at 2025-12-01 22:23:32.068778: /forecast London
+'bot' at 2025-12-01 22:23:32.847096: http://www.7timer.info/bin/civil.php?lon=-0.1277653&lat=51.5074456&ac=0&lang=en&unit=metric&output=internal&tzshift=0
+'Glek Glekiv' at 2025-12-08 00:09:16.326811: /start
+'bot' at 2025-12-08 00:09:16.328881: hallo
+'Glek Glekiv' at 2025-12-08 00:09:29.424034: /current Kemerovo
+'bot' at 2025-12-08 00:09:30.295989: 
+    Current weather in Кемерово:
+    temperature: -20.7°C;
+    condition: Partly cloudy;
+    wind speed: 8.6 km/h ; direction: N;
+    pressure: 1027.0 mb;
+    humidity: 77%;
+    
+'Glek Glekiv' at 2025-12-08 00:09:42.864458: /forecast Kemerovo
+'bot' at 2025-12-08 00:09:43.206511: http://www.7timer.info/bin/civil.php?lon=86.0871213&lat=55.3550907&ac=0&lang=en&unit=metric&output=internal&tzshift=0
+'Glek Glekiv' at 2025-12-08 00:09:53.403602: /astro Kemerovo
+'bot' at 2025-12-08 00:09:53.735274: https://www.7timer.info/bin/astro.php?lon=86.0871213&lat=55.3550907&ac=0&lang=en&unit=metric&output=internal&tzshift=0
